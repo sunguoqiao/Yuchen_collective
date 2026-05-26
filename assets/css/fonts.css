@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "JT Percy";
+  src: url("../fonts/JT Percy Regular.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+table {
+  font-family: "JT Percy", serif;
+}
+
+th {
+  text-align: left;
+  vertical-align: middle;
+}
